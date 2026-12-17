@@ -2,7 +2,7 @@
 
 **HemoTrack** is a lightweight, offline-first Progressive Web App (PWA) designed specifically for **hemodialysis patients and caregivers**. It focuses on accurate **true body weight tracking** by deducting the exact weight of clothes and pocket items before every session.
 
-🔗 **Live App:** `https://kinship1.github.io/track_dialysis/`
+[Open HemoTrack](https://kinship1.github.io/track_dialysis/)
 
 ---
 
@@ -33,11 +33,11 @@
 
 ## 🗂️ Repository Structure
 
-| File | Purpose |
-| :--- | :--- |
-| `index.html` | Complete self-contained application (UI, styles, logic, and SVG charts) |
-| `manifest.json` | Web App Manifest for Android home screen installation |
-| `sw.js` | Service Worker for offline caching |
+| File            | Purpose                                                                 |
+| :-------------- | :---------------------------------------------------------------------- |
+| `index.html`    | Complete self-contained application (UI, styles, logic, and SVG charts) |
+| `manifest.json` | Web App Manifest for Android home screen installation                   |
+| `sw.js`         | Service Worker for offline caching                                      |
 
 ---
 
